@@ -1,6 +1,6 @@
 ## Karan Solanki
 
-I make small, quiet apps for Windows: black and white, free, and light on your PC.
+I make small, quiet apps for Windows: simple, free, and light on your PC.
 
 <table>
   <tr>
